@@ -1,0 +1,17 @@
+name: mediconnect
+description: A daily medicine tracker for MediConnect.ai.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ^3.5.0
+dependencies:
+  flutter:
+    sdk: flutter
+  path_provider: ^2.1.5
+  web: ^1.1.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
